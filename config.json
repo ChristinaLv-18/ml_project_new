@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "min_macro_f1": 0.75,
+  "max_title_length": 300,
+  "dataset_version": "train-v2",
+  "eval_version": "eval-v2",
+  "labels": [
+    "beauty",
+    "food",
+    "household",
+    "pet"
+  ]
+}

@@ -1,0 +1,20 @@
+{"id": "e01", "input": {"title": "Nuvello шампунь для окрашенных волос 250 мл"}, "expected": "beauty", "kind": "normal"}
+{"id": "e02", "input": {"title": "Крем д/рук восстанавливающий 75 мл"}, "expected": "beauty", "kind": "normal"}
+{"id": "e03", "input": {"title": "Туш для ресниц ультрачерная"}, "expected": "beauty", "kind": "boundary"}
+{"id": "e04", "input": {"title": "Кондиционер увлажняющий для локонов 200ml"}, "expected": "beauty", "kind": "boundary"}
+{"id": "e05", "input": {"title": "Кофе арабика зерно 1 кг"}, "expected": "food", "kind": "normal"}
+{"id": "e06", "input": {"title": "Йогурт питьевой манго 270 г"}, "expected": "food", "kind": "normal"}
+{"id": "e07", "input": {"title": "Масло оливковое extra virgin 500 мл"}, "expected": "food", "kind": "boundary"}
+{"id": "e08", "input": {"title": "Гречневая крупа ядрица 800 г"}, "expected": "food", "kind": "normal"}
+{"id": "e09", "input": {"title": "Гель для стирки черного белья 1,5 л"}, "expected": "household", "kind": "normal"}
+{"id": "e10", "input": {"title": "Губки кухонные 5 шт"}, "expected": "household", "kind": "normal"}
+{"id": "e11", "input": {"title": "Кондиционер для ткани свежий хлопок 1 л"}, "expected": "household", "kind": "boundary"}
+{"id": "e12", "input": {"title": "Средство д/мытья посуды лайм"}, "expected": "household", "kind": "normal"}
+{"id": "e13", "input": {"title": "Кошачий корм с уткой 85 г"}, "expected": "pet", "kind": "normal"}
+{"id": "e14", "input": {"title": "Наполнитель древесный для котов 5 л"}, "expected": "pet", "kind": "normal"}
+{"id": "e15", "input": {"title": "Dog treats lamb 100g"}, "expected": "pet", "kind": "normal"}
+{"id": "e16", "input": {"title": "Шампунь для щенка без слез 200 мл"}, "expected": "pet", "kind": "boundary"}
+{"id": "e17", "input": {"title": ""}, "expected": 422, "kind": "invalid"}
+{"id": "e18", "input": {"title": "  "}, "expected": 422, "kind": "invalid"}
+{"id": "e19", "input": {"title": 123}, "expected": 422, "kind": "invalid"}
+{"id": "e20", "input": {"title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}, "expected": 422, "kind": "invalid"}
