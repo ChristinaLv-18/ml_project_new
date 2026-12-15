@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "minimum": 0.75,
+  "macro_f1": 0.1,
+  "report_sha256": "a3fefe7827542d2e3d77fb8c1b2d1924193e5e36673409f51743551c3ef29d1b"
+}
