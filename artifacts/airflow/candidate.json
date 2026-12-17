@@ -1,0 +1,313 @@
+{
+  "version": "candidate",
+  "accuracy": 0.9375,
+  "macro_f1": 0.9365079365079365,
+  "labels": [
+    "beauty",
+    "food",
+    "household",
+    "pet"
+  ],
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      3
+    ]
+  ],
+  "invalid_total": 4,
+  "invalid_passed": 4,
+  "cases": [
+    {
+      "id": "e01",
+      "input": {
+        "title": "Nuvello шампунь для окрашенных волос 250 мл"
+      },
+      "expected": "beauty",
+      "kind": "normal",
+      "actual": "beauty",
+      "correct": true,
+      "confidence": 0.6741676212465667,
+      "latency_ms": 2.86
+    },
+    {
+      "id": "e02",
+      "input": {
+        "title": "Крем д/рук восстанавливающий 75 мл"
+      },
+      "expected": "beauty",
+      "kind": "normal",
+      "actual": "beauty",
+      "correct": true,
+      "confidence": 0.72843201137019,
+      "latency_ms": 1.11
+    },
+    {
+      "id": "e03",
+      "input": {
+        "title": "Туш для ресниц ультрачерная"
+      },
+      "expected": "beauty",
+      "kind": "boundary",
+      "actual": "beauty",
+      "correct": true,
+      "confidence": 0.6836634593211754,
+      "latency_ms": 0.776
+    },
+    {
+      "id": "e04",
+      "input": {
+        "title": "Кондиционер увлажняющий для локонов 200ml"
+      },
+      "expected": "beauty",
+      "kind": "boundary",
+      "actual": "beauty",
+      "correct": true,
+      "confidence": 0.40119950130873944,
+      "latency_ms": 0.81
+    },
+    {
+      "id": "e05",
+      "input": {
+        "title": "Кофе арабика зерно 1 кг"
+      },
+      "expected": "food",
+      "kind": "normal",
+      "actual": "food",
+      "correct": true,
+      "confidence": 0.7081155898352589,
+      "latency_ms": 0.72
+    },
+    {
+      "id": "e06",
+      "input": {
+        "title": "Йогурт питьевой манго 270 г"
+      },
+      "expected": "food",
+      "kind": "normal",
+      "actual": "food",
+      "correct": true,
+      "confidence": 0.801693617355585,
+      "latency_ms": 1.467
+    },
+    {
+      "id": "e07",
+      "input": {
+        "title": "Масло оливковое extra virgin 500 мл"
+      },
+      "expected": "food",
+      "kind": "boundary",
+      "actual": "food",
+      "correct": true,
+      "confidence": 0.6400757293868765,
+      "latency_ms": 1.188
+    },
+    {
+      "id": "e08",
+      "input": {
+        "title": "Гречневая крупа ядрица 800 г"
+      },
+      "expected": "food",
+      "kind": "normal",
+      "actual": "food",
+      "correct": true,
+      "confidence": 0.5753568688499825,
+      "latency_ms": 0.927
+    },
+    {
+      "id": "e09",
+      "input": {
+        "title": "Гель для стирки черного белья 1,5 л"
+      },
+      "expected": "household",
+      "kind": "normal",
+      "actual": "household",
+      "correct": true,
+      "confidence": 0.8881570673336096,
+      "latency_ms": 0.822
+    },
+    {
+      "id": "e10",
+      "input": {
+        "title": "Губки кухонные 5 шт"
+      },
+      "expected": "household",
+      "kind": "normal",
+      "actual": "household",
+      "correct": true,
+      "confidence": 0.3505963490435653,
+      "latency_ms": 0.765
+    },
+    {
+      "id": "e11",
+      "input": {
+        "title": "Кондиционер для ткани свежий хлопок 1 л"
+      },
+      "expected": "household",
+      "kind": "boundary",
+      "actual": "household",
+      "correct": true,
+      "confidence": 0.5321850114037424,
+      "latency_ms": 0.898
+    },
+    {
+      "id": "e12",
+      "input": {
+        "title": "Средство д/мытья посуды лайм"
+      },
+      "expected": "household",
+      "kind": "normal",
+      "actual": "household",
+      "correct": true,
+      "confidence": 0.8920177703761454,
+      "latency_ms": 0.729
+    },
+    {
+      "id": "e13",
+      "input": {
+        "title": "Кошачий корм с уткой 85 г"
+      },
+      "expected": "pet",
+      "kind": "normal",
+      "actual": "pet",
+      "correct": true,
+      "confidence": 0.6409466299943405,
+      "latency_ms": 0.683
+    },
+    {
+      "id": "e14",
+      "input": {
+        "title": "Наполнитель древесный для котов 5 л"
+      },
+      "expected": "pet",
+      "kind": "normal",
+      "actual": "pet",
+      "correct": true,
+      "confidence": 0.4237550938683508,
+      "latency_ms": 0.78
+    },
+    {
+      "id": "e15",
+      "input": {
+        "title": "Dog treats lamb 100g"
+      },
+      "expected": "pet",
+      "kind": "normal",
+      "actual": "pet",
+      "correct": true,
+      "confidence": 0.7578237197564487,
+      "latency_ms": 1.133
+    },
+    {
+      "id": "e16",
+      "input": {
+        "title": "Шампунь для щенка без слез 200 мл"
+      },
+      "expected": "pet",
+      "kind": "boundary",
+      "actual": "beauty",
+      "correct": false,
+      "confidence": 0.4652577682079669,
+      "latency_ms": 1.172
+    },
+    {
+      "id": "e17",
+      "input": {
+        "title": ""
+      },
+      "expected": 422,
+      "kind": "invalid",
+      "actual": 422,
+      "correct": true,
+      "confidence": null,
+      "latency_ms": 0.02
+    },
+    {
+      "id": "e18",
+      "input": {
+        "title": "  "
+      },
+      "expected": 422,
+      "kind": "invalid",
+      "actual": 422,
+      "correct": true,
+      "confidence": null,
+      "latency_ms": 0.01
+    },
+    {
+      "id": "e19",
+      "input": {
+        "title": 123
+      },
+      "expected": 422,
+      "kind": "invalid",
+      "actual": 422,
+      "correct": true,
+      "confidence": null,
+      "latency_ms": 0.003
+    },
+    {
+      "id": "e20",
+      "input": {
+        "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "expected": 422,
+      "kind": "invalid",
+      "actual": 422,
+      "correct": true,
+      "confidence": null,
+      "latency_ms": 0.003
+    }
+  ],
+  "metadata": {
+    "git_commit": "e6fbf8a1f67f5ab34a6f48e23eef9eebd9b7e24e",
+    "python": "3.11.18",
+    "sklearn": "1.8.0",
+    "requirements_sha256": "d9c200ab1bed39001efcf5e3ce86353b35ced850bbb347518f74aae605cffcc9",
+    "train_sha256": "ffba89d88e7a365445cf5deb5ecad411151c4859e1426b47de68a202cb53715d",
+    "eval_sha256": "be1574cb05dde0466c192cee4551b02e34040c9037875a412efcd4eeab032188",
+    "config_sha256": "031c580f6544e951f251424b22887d2ef4484702b3f0423460c6b7cf89ab2919",
+    "code_sha256": {
+      "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "app/schema.py": "a4be49e9cc08eb3710fe4921b9d6e163dafaef48f14d62f4de2e357a54de5d42",
+      "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pipeline/models.py": "30c7b859e775006516e09de6a45661d6ccd27d09ca15d76dac0cdd17193fe4ec",
+      "pipeline/quality.py": "499f2f45925435fd30f0ed5b16b2238772366b548cf1f83cc24f5da3e09b3cf0",
+      "pipeline/run.py": "f792b9cf1d75a2335476cedac4824506b46885e0d1330ef146e5cf892982bbc4",
+      "dags/product_category_dag.py": "df58a811394ae337a0dc9d373c7e4607f6147e42c1a4b33c7cf7e4ce75dbf7fb"
+    },
+    "seed": 42,
+    "min_macro_f1": 0.75,
+    "max_title_length": 300,
+    "dataset_version": "train-v2",
+    "eval_version": "eval-v2",
+    "labels": [
+      "beauty",
+      "food",
+      "household",
+      "pet"
+    ]
+  },
+  "model_sha256": "5e8dee6d1294f79b5b5be34fa675a5b5752c6115b98aed05960d9836487bb03f",
+  "model_params": "Pipeline(steps=[('features',\n                 FeatureUnion(transformer_list=[('word',\n                                                 TfidfVectorizer(ngram_range=(1,\n                                                                              2))),\n                                                ('char',\n                                                 TfidfVectorizer(analyzer='char_wb',\n                                                                 ngram_range=(3,\n                                                                              5)))])),\n                ('classifier',\n                 LogisticRegression(max_iter=1000, random_state=42))])",
+  "run_id": "0addfee0e4b2456483c7b36390ef78d5"
+}

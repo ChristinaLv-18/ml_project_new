@@ -1,0 +1,37 @@
+{
+  "model_version": "candidate-5e8dee6d1294",
+  "variant": "candidate",
+  "model_sha256": "5e8dee6d1294f79b5b5be34fa675a5b5752c6115b98aed05960d9836487bb03f",
+  "run_id": "0addfee0e4b2456483c7b36390ef78d5",
+  "registry_version": "3",
+  "macro_f1": 0.9365079365079365,
+  "metadata": {
+    "git_commit": "e6fbf8a1f67f5ab34a6f48e23eef9eebd9b7e24e",
+    "python": "3.11.18",
+    "sklearn": "1.8.0",
+    "requirements_sha256": "d9c200ab1bed39001efcf5e3ce86353b35ced850bbb347518f74aae605cffcc9",
+    "train_sha256": "ffba89d88e7a365445cf5deb5ecad411151c4859e1426b47de68a202cb53715d",
+    "eval_sha256": "be1574cb05dde0466c192cee4551b02e34040c9037875a412efcd4eeab032188",
+    "config_sha256": "031c580f6544e951f251424b22887d2ef4484702b3f0423460c6b7cf89ab2919",
+    "code_sha256": {
+      "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "app/schema.py": "a4be49e9cc08eb3710fe4921b9d6e163dafaef48f14d62f4de2e357a54de5d42",
+      "pipeline/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pipeline/models.py": "30c7b859e775006516e09de6a45661d6ccd27d09ca15d76dac0cdd17193fe4ec",
+      "pipeline/quality.py": "499f2f45925435fd30f0ed5b16b2238772366b548cf1f83cc24f5da3e09b3cf0",
+      "pipeline/run.py": "f792b9cf1d75a2335476cedac4824506b46885e0d1330ef146e5cf892982bbc4",
+      "dags/product_category_dag.py": "df58a811394ae337a0dc9d373c7e4607f6147e42c1a4b33c7cf7e4ce75dbf7fb"
+    },
+    "seed": 42,
+    "min_macro_f1": 0.75,
+    "max_title_length": 300,
+    "dataset_version": "train-v2",
+    "eval_version": "eval-v2",
+    "labels": [
+      "beauty",
+      "food",
+      "household",
+      "pet"
+    ]
+  }
+}
