@@ -1,0 +1,66 @@
+name: ML quality CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Check Python syntax
+        run: python -m compileall -q app pipeline dags scripts tests
+
+      - name: Run tests
+        run: python -m pytest -q tests --junitxml=work/pytest.xml
+
+      - name: Train models and check the candidate
+        run: python -m pipeline.run all --run ci
+
+      - name: Show evaluation results
+        if: always() && hashFiles('work/runs/ci/candidate-gate.json') != ''
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          folder = Path("work/runs/ci")
+          gate = json.loads((folder / "candidate-gate.json").read_text())
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              print("### Результаты на eval-v2\n", file=summary)
+              print("| Модель | Accuracy | Macro-F1 | Отклонено невалидных |", file=summary)
+              print("| --- | ---: | ---: | ---: |", file=summary)
+              for name in ("baseline", "previous", "candidate"):
+                  metrics = json.loads((folder / f"{name}.json").read_text())
+                  invalid = f"{metrics['invalid_passed']}/{metrics['invalid_total']}"
+                  print(f"| {name} | {metrics['accuracy']:.4f} | {metrics['macro_f1']:.4f} | {invalid} |", file=summary)
+              result = "пройдена" if gate["passed"] else "не пройдена"
+              print(f"\nПорог macro-F1 для candidate — {gate['minimum']:.2f}. Проверка {result}.", file=summary)
+          PY
+
+      - name: Save test and evaluation reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: evaluation
+          if-no-files-found: error
+          path: |
+            work/pytest.xml
+            work/runs/ci/baseline.json
+            work/runs/ci/previous.json
+            work/runs/ci/candidate.json
+            work/runs/ci/candidate-gate.json
