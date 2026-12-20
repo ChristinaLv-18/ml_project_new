@@ -1,0 +1,137 @@
+[
+  {
+    "phase": "release",
+    "version": {
+      "model_version": "candidate-ba2700def9a6",
+      "variant": "candidate",
+      "run_id": "2d5878340cb342cc9d300ff988b6fb83",
+      "registry_version": "2"
+    },
+    "health": {
+      "status": "ok"
+    },
+    "predictions": {
+      "valid": {
+        "status": 200,
+        "category": "beauty",
+        "confidence": 0.9554160858995844,
+        "model_version": "candidate-ba2700def9a6",
+        "request_id": "167041d5f32642dda755ec9f3cd09f55"
+      },
+      "e04": {
+        "status": 200,
+        "category": "beauty",
+        "confidence": 0.40119950130874,
+        "model_version": "candidate-ba2700def9a6",
+        "request_id": "e653e11cf52f43c2bd186e49b6d543c0"
+      },
+      "empty": {
+        "status": 422,
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "4f65439387574cf996650214c79f1413"
+      },
+      "too_long": {
+        "status": 422,
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "8d55bd9033b84c289f2c5b90732a153b"
+      }
+    },
+    "inference": {
+      "count": 20,
+      "median_ms": 0.659,
+      "p95_ms": 1.665,
+      "max_ms": 1.815
+    },
+    "model_bytes": 569372
+  },
+  {
+    "phase": "rollback",
+    "version": {
+      "model_version": "previous-66b18306fb2e",
+      "variant": "previous",
+      "run_id": "63ab03a74555483b80106be66087b1e9",
+      "registry_version": "1"
+    },
+    "health": {
+      "status": "ok"
+    },
+    "predictions": {
+      "valid": {
+        "status": 200,
+        "category": "beauty",
+        "confidence": 0.8962088918404171,
+        "model_version": "previous-66b18306fb2e",
+        "request_id": "baa8ac70e19f4fc1bbdd4c05a216c12e"
+      },
+      "e04": {
+        "status": 200,
+        "category": "household",
+        "confidence": 0.44385065758347225,
+        "model_version": "previous-66b18306fb2e",
+        "request_id": "071ac10088ea4746ac8dac3d6b848b40"
+      },
+      "empty": {
+        "status": 422,
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "b0097de49f264a17af8d663c162df045"
+      },
+      "too_long": {
+        "status": 422,
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "f15fceaa54a441d2bfb0de01364534c0"
+      }
+    },
+    "inference": {
+      "count": 20,
+      "median_ms": 0.213,
+      "p95_ms": 0.445,
+      "max_ms": 0.524
+    },
+    "model_bytes": 43100
+  },
+  {
+    "phase": "restore",
+    "version": {
+      "model_version": "candidate-ba2700def9a6",
+      "variant": "candidate",
+      "run_id": "2d5878340cb342cc9d300ff988b6fb83",
+      "registry_version": "2"
+    },
+    "health": {
+      "status": "ok"
+    },
+    "predictions": {
+      "valid": {
+        "status": 200,
+        "category": "beauty",
+        "confidence": 0.9554160858995844,
+        "model_version": "candidate-ba2700def9a6",
+        "request_id": "2a352ca4305345bba469a42804e36772"
+      },
+      "e04": {
+        "status": 200,
+        "category": "beauty",
+        "confidence": 0.40119950130874,
+        "model_version": "candidate-ba2700def9a6",
+        "request_id": "9edbe085f56d46bf83586838fc107d5c"
+      },
+      "empty": {
+        "status": 422,
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "d9dc9425b7704ee68e86fc403e4b7bcb"
+      },
+      "too_long": {
+        "status": 422,
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "fdf5224ada63473498cf10c4e4d69013"
+      }
+    },
+    "inference": {
+      "count": 20,
+      "median_ms": 0.625,
+      "p95_ms": 1.177,
+      "max_ms": 1.285
+    },
+    "model_bytes": 569372
+  }
+]

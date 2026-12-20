@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-20T11:54:41.429281+00:00",
+  "client": "FastAPI TestClient",
+  "requests": 18,
+  "expected_422": 6,
+  "5xx": 0,
+  "all_requests": {
+    "count": 18,
+    "median_ms": 0.815,
+    "p95_ms": 2.751,
+    "max_ms": 2.751
+  },
+  "predict_200": {
+    "count": 6,
+    "median_ms": 1.756,
+    "p95_ms": 2.751,
+    "max_ms": 2.751
+  },
+  "input_characters": [
+    13,
+    41,
+    13,
+    41,
+    13,
+    41
+  ],
+  "active_after": "candidate-ba2700def9a6"
+}
