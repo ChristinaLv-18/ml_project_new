@@ -1,0 +1,45 @@
+{
+  "container": "product-category-api",
+  "container_id": "ca42d720fc60bcdc1af8f017b500614e4977562c0aab2e81a5b9df5ea4e0a0e1",
+  "image": "product-category:v2",
+  "image_id": "sha256:5f4331e2c8e670e12fd5e78a22020630c34caaf01395fb6a58279c538b0d5d4a",
+  "checked_at_utc": "2026-12-20T10:55:04.100804+00:00",
+  "url": "http://127.0.0.1:8001",
+  "checks": {
+    "health": {
+      "status": 200,
+      "body": {
+        "status": "ok"
+      },
+      "request_id": "36176dbbd7c149208fbe5d8a53e2364a"
+    },
+    "version": {
+      "status": 200,
+      "body": {
+        "model_version": "candidate-fd598cc04f0f",
+        "variant": "candidate",
+        "run_id": null,
+        "registry_version": null
+      },
+      "request_id": "158937c460734777b516be14b381c0c7"
+    },
+    "predict": {
+      "status": 200,
+      "body": {
+        "category": "pet",
+        "confidence": 0.9599308971969254,
+        "model_version": "candidate-fd598cc04f0f",
+        "request_id": "e1bf517b67d540f6bde2ec7c438658b0"
+      },
+      "request_id": "e1bf517b67d540f6bde2ec7c438658b0"
+    },
+    "empty_title": {
+      "status": 422,
+      "body": {
+        "detail": "title must be a nonblank string of 1–300 characters; no extra fields",
+        "request_id": "b70122622ee0459db6adf76960662206"
+      },
+      "request_id": "b70122622ee0459db6adf76960662206"
+    }
+  }
+}
